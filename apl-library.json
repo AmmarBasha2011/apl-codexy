@@ -3,7 +3,7 @@
  "package": "codexy",
  "version": "1.0.0",
  "title": "مكتبة codexy للغة APL",
- "description": "مكتبة codexy للغة APL. كلمات عربية للغة APL تلف حزمة codexy.",
+ "description": "أداة سطر أوامر للبرمجة الآلية بأسماء عربية: تحميل الإعدادات وحفظها.",
  "entry": "codexy_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
